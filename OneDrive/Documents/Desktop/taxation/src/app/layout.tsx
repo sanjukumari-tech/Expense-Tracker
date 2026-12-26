@@ -24,10 +24,18 @@ export const metadata: Metadata = {
     "business advisory CA",
     "FEMA compliance",
     "CA near me",
-    "KG Associates CA",
+    "Taxation & Associates CA",
     "tax consultant India",
     "financial compliance services",
   ].join(", "),
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon.png", type: "image/png" },
+      { url: "/favicon.ico" },
+    ],
+    apple: [{ url: "/icon.png" }],
+  },
   openGraph: {
     title: "Taxation & Associates | Chartered Accountants | Tax, Audit & GST",
     description:

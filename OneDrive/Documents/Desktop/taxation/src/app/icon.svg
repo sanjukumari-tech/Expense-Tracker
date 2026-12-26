@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d06b"/>
+      <stop offset="50%" stop-color="#d4a832"/>
+      <stop offset="100%" stop-color="#a87e1b"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <!-- Balance Scale Top Beam & Pillar (CA / Audit Symbol) -->
+  <path d="M32 11v14M20 16h24" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="32" cy="11" r="2.2" fill="url(#goldGrad)"/>
+  <!-- Left & Right Scale Pans -->
+  <path d="M20 16l-5 9h10l-5-9z" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M44 16l-5 9h10l-5-9z" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Divider Line -->
+  <line x1="16" y1="30" x2="48" y2="30" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.55"/>
+  <!-- CA Monogram -->
+  <text x="32" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="21" letter-spacing="1.5" fill="url(#goldGrad)">CA</text>
+</svg>
